@@ -1,0 +1,103 @@
+{
+  "model": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\weights\\best.pt",
+  "split": "val",
+  "imgsz": 640,
+  "map50": 0.4323,
+  "map50_95": 0.165,
+  "mean_precision": 0.5629,
+  "mean_recall": 0.3966,
+  "recommended_conf_max_f1": 0.21,
+  "max_f1_on_val": 0.4665,
+  "threshold_sweep": [
+    {
+      "conf": 0.1,
+      "precision": 0.3591,
+      "recall": 0.5143,
+      "f1": 0.4229
+    },
+    {
+      "conf": 0.15,
+      "precision": 0.4608,
+      "recall": 0.4541,
+      "f1": 0.4574
+    },
+    {
+      "conf": 0.2,
+      "precision": 0.5597,
+      "recall": 0.3987,
+      "f1": 0.4657
+    },
+    {
+      "conf": 0.25,
+      "precision": 0.6499,
+      "recall": 0.3541,
+      "f1": 0.4584
+    },
+    {
+      "conf": 0.3,
+      "precision": 0.7383,
+      "recall": 0.3105,
+      "f1": 0.4371
+    },
+    {
+      "conf": 0.35,
+      "precision": 0.8198,
+      "recall": 0.2676,
+      "f1": 0.4035
+    },
+    {
+      "conf": 0.4,
+      "precision": 0.876,
+      "recall": 0.2215,
+      "f1": 0.3536
+    },
+    {
+      "conf": 0.45,
+      "precision": 0.9154,
+      "recall": 0.1769,
+      "f1": 0.2966
+    },
+    {
+      "conf": 0.501,
+      "precision": 0.9488,
+      "recall": 0.1316,
+      "f1": 0.2311
+    },
+    {
+      "conf": 0.55,
+      "precision": 0.9619,
+      "recall": 0.0904,
+      "f1": 0.1653
+    },
+    {
+      "conf": 0.6,
+      "precision": 0.9655,
+      "recall": 0.0542,
+      "f1": 0.1026
+    },
+    {
+      "conf": 0.65,
+      "precision": 0.975,
+      "recall": 0.028,
+      "f1": 0.0544
+    },
+    {
+      "conf": 0.7,
+      "precision": 0.9745,
+      "recall": 0.011,
+      "f1": 0.0217
+    },
+    {
+      "conf": 0.75,
+      "precision": 1.0,
+      "recall": 0.0025,
+      "f1": 0.005
+    },
+    {
+      "conf": 0.8,
+      "precision": 1.0,
+      "recall": 0.0002,
+      "f1": 0.0004
+    }
+  ]
+}

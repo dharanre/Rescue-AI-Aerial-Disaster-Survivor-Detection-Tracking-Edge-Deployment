@@ -1,0 +1,47 @@
+{
+  "environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "machine": "AMD64",
+    "processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_cores_logical": 12,
+    "cpu_cores_physical": 6,
+    "total_ram_gb": 16.33,
+    "executed_on_raspberry_pi_hardware": false
+  },
+  "benchmarks": [
+    {
+      "model": "rescue_ai\\weights\\best_ncnn_model",
+      "backend": "ncnn_standalone",
+      "imgsz": 640,
+      "threads": 4,
+      "with_tracking": true,
+      "frames_benchmarked": 60,
+      "model_size_mb": 4.774,
+      "mean_latency_ms": 70.97,
+      "median_latency_ms": 70.67,
+      "p95_latency_ms": 77.42,
+      "fps": 14.09,
+      "rss_before_mb": 77.6,
+      "rss_after_load_mb": 96.9,
+      "rss_peak_mb": 211.5,
+      "avg_system_cpu_pct": 50.7
+    },
+    {
+      "model": "rescue_ai\\weights\\best.pt",
+      "backend": "ultralytics_pt",
+      "imgsz": 640,
+      "threads": 4,
+      "with_tracking": true,
+      "frames_benchmarked": 60,
+      "model_size_mb": 5.182,
+      "mean_latency_ms": 61.28,
+      "median_latency_ms": 55.55,
+      "p95_latency_ms": 81.34,
+      "fps": 16.32,
+      "rss_before_mb": 86.1,
+      "rss_after_load_mb": 437.6,
+      "rss_peak_mb": 608.6,
+      "avg_system_cpu_pct": 88.2
+    }
+  ]
+}

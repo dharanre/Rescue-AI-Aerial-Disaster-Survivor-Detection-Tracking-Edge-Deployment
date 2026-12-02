@@ -1,0 +1,6 @@
+model_weights: C:\Users\giridharan\Downloads\ai model1\rescue_ai\weights\best.pt
+imgsz: 640
+conf_threshold: 0.21
+iou_threshold: 0.45
+class_names:
+  0: person

@@ -1,0 +1,18 @@
+# Training & evaluation environment (Windows 11 + NVIDIA CUDA 12.1)
+# Install PyTorch CUDA first:
+#   uv pip install torch==2.5.1+cu121 torchvision==0.20.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+ultralytics==8.4.224
+ncnn==1.0.20261020
+pnnx==20260526
+onnx==1.23.2
+onnxslim==0.1.98
+albumentations==2.0.8
+motmetrics==1.4.0
+opencv-python==5.1.0.95
+scipy==1.17.1
+PyYAML==6.0.4
+psutil==7.2.2
+tabulate==0.10.0
+pytest==9.2.0

@@ -1,0 +1,53 @@
+# Dataset sources, licenses, and mapping metadata for Rescue AI (Phase 1 & Phase 2).
+# Never fabricate samples; only real downloaded or user-provided datasets are listed.
+
+datasets:
+  visdrone2019_det:
+    name: "VisDrone2019-DET"
+    task: "Aerial object detection (Phase 1 detector training & evaluation)"
+    source_repo: "https://github.com/VisDrone/VisDrone-Dataset"
+    mirror_assets:
+      train: "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-train.zip"
+      val: "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-val.zip"
+      test_dev: "https://github.com/ultralytics/assets/releases/download/v0.0.0/VisDrone2019-DET-test-dev.zip"
+    license: "CC BY-NC-SA 3.0 (Academic / Non-Commercial Use Only; attribution required)"
+    citation: "Zhu et al., Vision Meets Drones: Past, Present and Future (TPAMI 2021)"
+    original_categories:
+      0: "ignored_regions"
+      1: "pedestrian"
+      2: "people"
+      3: "bicycle"
+      4: "car"
+      5: "van"
+      6: "truck"
+      7: "tricycle"
+      8: "awning-tricycle"
+      9: "bus"
+      10: "motor"
+      11: "others"
+    human_category_mapping:
+      # Both standing/walking pedestrians and dense/other people map to unified `person` (class 0).
+      1: 0  # pedestrian -> person
+      2: 0  # people -> person
+    target_classes:
+      0: "person"
+
+  visdrone2019_mot:
+    name: "VisDrone2019-MOT"
+    task: "Aerial multi-object tracking (Phase 2 IDF1/MOTA evaluation)"
+    source_repo: "https://github.com/VisDrone/VisDrone-Dataset"
+    huggingface_mirror: "https://huggingface.co/datasets/Voxel51/visdrone-mot"
+    license: "CC BY-NC-SA 3.0 (Academic / Non-Commercial Use Only; attribution required)"
+    note: "Used for independent tracking evaluation (IDF1, MOTA) on unseen aerial video sequences."
+
+  optional_sar_extensions:
+    heridal:
+      name: "HERIDAL"
+      description: "Wilderness search-and-rescue aerial imagery"
+      license: "CC BY 4.0 (check specific distribution)"
+      manual_instructions: "Place images and YOLO labels under datasets/custom_sar/ if downloaded manually."
+    sard:
+      name: "SARD (Search and Rescue Dataset)"
+      description: "Drone-captured human postures (standing, sitting, lying, walking)"
+      license: "Check Kaggle/Roboflow distribution terms"
+      manual_instructions: "Place images and YOLO labels under datasets/custom_sar/ if downloaded manually."

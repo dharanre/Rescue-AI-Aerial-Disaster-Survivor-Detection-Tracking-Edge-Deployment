@@ -1,0 +1,8 @@
+# Lightweight Raspberry Pi 4 (ARM64, 4GB RAM) runtime dependencies.
+# Uses standalone NCNN + OpenCV + SciPy/NumPy ByteTrack (no PyTorch required on Pi).
+ncnn>=1.0.20240820
+opencv-python-headless>=4.9.0
+numpy>=1.26.0,<2.5.0
+scipy>=1.11.0
+PyYAML>=6.0.1
+psutil>=5.9.0

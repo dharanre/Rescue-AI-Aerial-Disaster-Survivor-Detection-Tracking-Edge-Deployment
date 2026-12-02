@@ -1,0 +1,41 @@
+# Python & environments
+.venv/
+.venv_pi/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ultralytics/
+.cache/
+
+# Raw and processed datasets (reproducible via src/data_prepare.py)
+datasets/
+*.part*
+reports/visdrone_metadata.json
+
+# Generated runtime outputs (keep key training curves & test confusion matrices)
+outputs/**
+!outputs/
+!outputs/train/
+!outputs/train/yolo26n_visdrone_640/
+outputs/train/yolo26n_visdrone_640/**
+!outputs/train/yolo26n_visdrone_640/results.csv
+!outputs/train/yolo26n_visdrone_640/results.png
+!outputs/train/yolo26n_visdrone_640/confusion_matrix.png
+!outputs/train/yolo26n_visdrone_640/confusion_matrix_normalized.png
+!outputs/test_640_ultralytics/
+!outputs/test_640_ultralytics/best/
+outputs/test_640_ultralytics/best/**
+!outputs/test_640_ultralytics/best/confusion_matrix.png
+!outputs/test_640_ultralytics/best/BoxPR_curve.png
+!outputs/test_640_ncnn_ultralytics/
+!outputs/test_640_ncnn_ultralytics/best_ncnn_model/
+outputs/test_640_ncnn_ultralytics/best_ncnn_model/**
+!outputs/test_640_ncnn_ultralytics/best_ncnn_model/confusion_matrix.png
+
+# Keep final trained & NCNN weights; ignore redundant/base weights
+weights/*.pt
+!weights/best.pt
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db

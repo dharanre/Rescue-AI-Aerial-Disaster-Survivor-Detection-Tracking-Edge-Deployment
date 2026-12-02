@@ -1,0 +1,102 @@
+{
+  "model": "rescue_ai\\weights\\best_yolo26n_640.pt",
+  "split": "test",
+  "images_evaluated": 1610,
+  "imgsz": 800,
+  "conf_threshold": 0.21,
+  "iou_nms": 0.45,
+  "iou_match": 0.5,
+  "ultralytics_metrics": {
+    "mAP50": 0.2999,
+    "mAP50_95": 0.1114,
+    "mean_precision": 0.5047,
+    "mean_recall": 0.3005
+  },
+  "operating_point_metrics": {
+    "tp": 6877,
+    "fp": 3585,
+    "fn": 20505,
+    "precision": 0.6573,
+    "recall": 0.2512,
+    "f1": 0.3634
+  },
+  "confusion_counts": {
+    "TP": 6877,
+    "FP": 3585,
+    "FN": 20505,
+    "TN_note": "Object detection has unbounded background; TN is not defined per-box."
+  },
+  "scale_recall": {
+    "large": {
+      "matched": 77,
+      "total": 95,
+      "recall": 0.8105
+    },
+    "medium": {
+      "matched": 1641,
+      "total": 2415,
+      "recall": 0.6795
+    },
+    "small": {
+      "matched": 2918,
+      "total": 6383,
+      "recall": 0.4572
+    },
+    "tiny": {
+      "matched": 2241,
+      "total": 18489,
+      "recall": 0.1212
+    }
+  },
+  "small_person_lt32px_recall": {
+    "matched": 5159,
+    "total": 24872,
+    "recall": 0.2074
+  },
+  "occlusion_recall": {
+    "heavy": {
+      "matched": 312,
+      "total": 1593,
+      "recall": 0.1959
+    },
+    "none": {
+      "matched": 4346,
+      "total": 16033,
+      "recall": 0.2711
+    },
+    "partial": {
+      "matched": 2219,
+      "total": 9756,
+      "recall": 0.2274
+    }
+  },
+  "lighting_metrics": {
+    "bright": {
+      "tp": 49,
+      "fp": 14,
+      "fn": 142,
+      "precision": 0.7778,
+      "recall": 0.2565,
+      "f1": 0.3858
+    },
+    "low_light": {
+      "tp": 570,
+      "fp": 394,
+      "fn": 2770,
+      "precision": 0.5913,
+      "recall": 0.1707,
+      "f1": 0.2649
+    },
+    "normal": {
+      "tp": 6258,
+      "fp": 3177,
+      "fn": 17593,
+      "precision": 0.6633,
+      "recall": 0.2624,
+      "f1": 0.376
+    }
+  },
+  "sample_visualizations_dir": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\outputs\\test_800_zeroshot_samples\\best_yolo26n_640",
+  "ultralytics_plots_dir": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\outputs\\test_800_zeroshot_ultralytics\\best_yolo26n_640",
+  "breakdown_chart": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\reports\\test_800_zeroshot_breakdown.png"
+}

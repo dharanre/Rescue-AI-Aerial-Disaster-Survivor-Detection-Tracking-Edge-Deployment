@@ -1,0 +1,102 @@
+{
+  "model": "rescue_ai\\weights\\best_ncnn_model",
+  "split": "test",
+  "images_evaluated": 1610,
+  "imgsz": 640,
+  "conf_threshold": 0.21,
+  "iou_nms": 0.45,
+  "iou_match": 0.5,
+  "ultralytics_metrics": {
+    "mAP50": 0.2464,
+    "mAP50_95": 0.0891,
+    "mean_precision": 0.4667,
+    "mean_recall": 0.254
+  },
+  "operating_point_metrics": {
+    "tp": 5517,
+    "fp": 2775,
+    "fn": 21865,
+    "precision": 0.6653,
+    "recall": 0.2015,
+    "f1": 0.3093
+  },
+  "confusion_counts": {
+    "TP": 5517,
+    "FP": 2775,
+    "FN": 21865,
+    "TN_note": "Object detection has unbounded background; TN is not defined per-box."
+  },
+  "scale_recall": {
+    "large": {
+      "matched": 81,
+      "total": 95,
+      "recall": 0.8526
+    },
+    "medium": {
+      "matched": 1552,
+      "total": 2415,
+      "recall": 0.6427
+    },
+    "small": {
+      "matched": 2463,
+      "total": 6383,
+      "recall": 0.3859
+    },
+    "tiny": {
+      "matched": 1421,
+      "total": 18489,
+      "recall": 0.0769
+    }
+  },
+  "small_person_lt32px_recall": {
+    "matched": 3884,
+    "total": 24872,
+    "recall": 0.1562
+  },
+  "occlusion_recall": {
+    "heavy": {
+      "matched": 252,
+      "total": 1593,
+      "recall": 0.1582
+    },
+    "none": {
+      "matched": 3479,
+      "total": 16033,
+      "recall": 0.217
+    },
+    "partial": {
+      "matched": 1786,
+      "total": 9756,
+      "recall": 0.1831
+    }
+  },
+  "lighting_metrics": {
+    "bright": {
+      "tp": 38,
+      "fp": 20,
+      "fn": 153,
+      "precision": 0.6552,
+      "recall": 0.199,
+      "f1": 0.3052
+    },
+    "low_light": {
+      "tp": 445,
+      "fp": 286,
+      "fn": 2895,
+      "precision": 0.6088,
+      "recall": 0.1332,
+      "f1": 0.2186
+    },
+    "normal": {
+      "tp": 5034,
+      "fp": 2469,
+      "fn": 18817,
+      "precision": 0.6709,
+      "recall": 0.2111,
+      "f1": 0.3211
+    }
+  },
+  "sample_visualizations_dir": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\outputs\\test_640_ncnn_samples\\best_ncnn_model",
+  "ultralytics_plots_dir": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\outputs\\test_640_ncnn_ultralytics\\best_ncnn_model",
+  "breakdown_chart": "C:\\Users\\giridharan\\Downloads\\ai model1\\rescue_ai\\reports\\test_640_ncnn_breakdown.png"
+}
