@@ -7,8 +7,20 @@ __pycache__/
 .ultralytics/
 .cache/
 
-# Raw and processed datasets (reproducible via src/data_prepare.py)
-datasets/
+# Raw and bulk image datasets (reproducible via src/data_prepare.py)
+datasets/**
+!datasets/
+!datasets/visdrone_person/
+!datasets/visdrone_person/labels/
+!datasets/visdrone_person/labels/*/
+!datasets/visdrone_person/labels/*/*.txt
+!datasets/visdrone_mot_val/
+!datasets/visdrone_mot_val/annotations/
+!datasets/visdrone_mot_val/annotations/uav0000086_00000_v.txt
+!datasets/visdrone_mot_val/sequences/
+!datasets/visdrone_mot_val/sequences/uav0000086_00000_v/
+!datasets/visdrone_mot_val/sequences/uav0000086_00000_v/*.jpg
+*.cache
 *.part*
 reports/visdrone_metadata.json
 
